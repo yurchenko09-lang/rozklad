@@ -42441,7 +42441,13 @@
       "entries": [],
       "status": "no_data",
       "weekday": "Субота"
+    },
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "entries": [],
+      "status": "no_data",
+      "weekday": "Понеділок"
     }
   },
-  "updatedAt": "2026-12-05T17:43:28.000Z"
+  "updatedAt": "2026-12-05T23:48:24.000Z"
 }
