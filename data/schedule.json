@@ -42447,7 +42447,13 @@
       "entries": [],
       "status": "no_data",
       "weekday": "Понеділок"
+    },
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "entries": [],
+      "status": "no_data",
+      "weekday": "Вівторок"
     }
   },
-  "updatedAt": "2026-12-06T15:11:15.000Z"
+  "updatedAt": "2026-12-06T22:26:00.000Z"
 }
