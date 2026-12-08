@@ -42453,7 +42453,13 @@
       "entries": [],
       "status": "no_data",
       "weekday": "Вівторок"
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "entries": [],
+      "status": "no_data",
+      "weekday": "Середа"
     }
   },
-  "updatedAt": "2026-12-07T14:38:31.000Z"
+  "updatedAt": "2026-12-08T03:58:13.000Z"
 }
