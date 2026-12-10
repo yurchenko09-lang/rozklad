@@ -42465,7 +42465,13 @@
       "entries": [],
       "status": "no_data",
       "weekday": "Четвер"
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "entries": [],
+      "status": "no_data",
+      "weekday": "П'ятниця"
     }
   },
-  "updatedAt": "2026-12-09T13:14:04.000Z"
+  "updatedAt": "2026-12-10T04:24:52.000Z"
 }
