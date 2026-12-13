@@ -42483,7 +42483,13 @@
       "entries": [],
       "status": "no_data",
       "weekday": "Понеділок"
+    },
+    "2026-12-15": {
+      "date": "2026-12-15",
+      "entries": [],
+      "status": "no_data",
+      "weekday": "Вівторок"
     }
   },
-  "updatedAt": "2026-12-13T08:04:20.000Z"
+  "updatedAt": "2026-12-13T23:59:03.000Z"
 }
