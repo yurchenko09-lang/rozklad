@@ -42495,7 +42495,13 @@
       "entries": [],
       "status": "no_data",
       "weekday": "Середа"
+    },
+    "2026-12-17": {
+      "date": "2026-12-17",
+      "entries": [],
+      "status": "no_data",
+      "weekday": "Четвер"
     }
   },
-  "updatedAt": "2026-12-15T11:08:36.000Z"
+  "updatedAt": "2026-12-16T05:08:24.000Z"
 }
