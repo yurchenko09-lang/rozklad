@@ -42507,7 +42507,13 @@
       "entries": [],
       "status": "no_data",
       "weekday": "П'ятниця"
+    },
+    "2026-12-19": {
+      "date": "2026-12-19",
+      "entries": [],
+      "status": "no_data",
+      "weekday": "Субота"
     }
   },
-  "updatedAt": "2026-12-17T20:55:31.000Z"
+  "updatedAt": "2026-12-18T00:11:46.000Z"
 }
