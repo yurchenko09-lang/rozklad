@@ -42513,7 +42513,13 @@
       "entries": [],
       "status": "no_data",
       "weekday": "Субота"
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "entries": [],
+      "status": "no_data",
+      "weekday": "Понеділок"
     }
   },
-  "updatedAt": "2026-12-19T19:42:59.000Z"
+  "updatedAt": "2026-12-19T22:44:46.000Z"
 }
