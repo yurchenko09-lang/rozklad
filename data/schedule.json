@@ -42543,7 +42543,13 @@
       "entries": [],
       "status": "no_data",
       "weekday": "П'ятниця"
+    },
+    "2026-12-26": {
+      "date": "2026-12-26",
+      "entries": [],
+      "status": "no_data",
+      "weekday": "Субота"
     }
   },
-  "updatedAt": "2026-12-24T20:46:03.000Z"
+  "updatedAt": "2026-12-25T01:02:52.000Z"
 }
