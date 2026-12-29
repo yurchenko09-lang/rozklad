@@ -42567,7 +42567,13 @@
       "entries": [],
       "status": "no_data",
       "weekday": "Середа"
+    },
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "entries": [],
+      "status": "no_data",
+      "weekday": "Четвер"
     }
   },
-  "updatedAt": "2026-12-29T17:41:32.000Z"
+  "updatedAt": "2026-12-29T23:03:06.000Z"
 }
