@@ -42573,7 +42573,13 @@
       "entries": [],
       "status": "no_data",
       "weekday": "Четвер"
+    },
+    "2027-01-01": {
+      "date": "2027-01-01",
+      "entries": [],
+      "status": "no_data",
+      "weekday": "П'ятниця"
     }
   },
-  "updatedAt": "2026-12-30T19:00:00.000Z"
+  "updatedAt": "2026-12-31T00:24:48.000Z"
 }
