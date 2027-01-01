@@ -42579,7 +42579,13 @@
       "entries": [],
       "status": "no_data",
       "weekday": "П'ятниця"
+    },
+    "2027-01-02": {
+      "date": "2027-01-02",
+      "entries": [],
+      "status": "no_data",
+      "weekday": "Субота"
     }
   },
-  "updatedAt": "2026-12-31T21:42:00.000Z"
+  "updatedAt": "2027-01-01T02:24:30.000Z"
 }
